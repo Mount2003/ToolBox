@@ -1,0 +1,19 @@
+[project]
+name = "toolbox"
+version = "0.1.0"
+description = "Personal toolbox for Python projects"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pyperclip>=1.11.0",
+    "seedir>=0.5.1",
+]
+
+[project.scripts]
+show-tree = "toolbox.show_tree:main"
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = []
